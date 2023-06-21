@@ -1,6 +1,9 @@
 Clone the React app
 -----------------------
-Clone the frontend repo from https://github.com/solanauniversity/solana-games 1.1 Add the environment variables in .env file 1.1.1 REACT_APP_BASE_APP : http://localhost:3000/api (recommended port) 1.1.2 REACT_APP_CIRCLE_API_AUTH_KEY : (Token received from the Circle API sandbox environment)
+Clone the frontend repo from https://github.com/whitewalkersol/Play-to-earn-Solana
+ 1.1 Add the environment variables in .env file 
+  1.1.1 REACT_APP_BASE_APP : http://localhost:3000/api (recommended port) 
+   1.1.2 REACT_APP_CIRCLE_API_AUTH_KEY : (Token received from the Circle API sandbox environment)
 Setting up the Phantom wallet
 --------------------------------------
 -Install Phantom wallet extension (it supports Chrome, Brave, Firefox and Edge browsers)
